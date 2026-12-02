@@ -1,0 +1,6 @@
+{
+  "name": "MusicFlow",
+  "description": "Feel Every Beat. Discover Your Sound. A dark-mode music streaming platform with 230+ songs, 42 curated playlists, artist profiles, live search, and HTML5 audio playback.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

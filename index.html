@@ -1,0 +1,391 @@
+<!doctype html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MusicFlow — Feel Every Beat. Discover Your Sound.</title>
+    <meta
+      name="description"
+      content="Discover millions of sounds, explore legendary artists, and enjoy music without limits on MusicFlow."
+    />
+    <meta property="og:title" content="MusicFlow — Feel Every Beat. Discover Your Sound." />
+    <meta
+      property="og:description"
+      content="Discover millions of sounds, explore legendary artists, and enjoy music without limits on MusicFlow."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Outfit:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <div id="app-shell" class="app-shell">
+      <!-- Mobile Sidebar Backdrop -->
+      <div id="sidebar-backdrop" class="sidebar-backdrop" aria-hidden="true"></div>
+
+      <!-- Fixed Left Sidebar Navigation -->
+      <aside id="sidebar" class="sidebar" aria-label="Primary Navigation">
+        <div class="sidebar-header">
+          <button type="button" class="brand-link" data-nav="home" aria-label="MusicFlow Home">
+            <span class="brand-mark" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 28 28" fill="none">
+                <defs>
+                  <linearGradient id="mf-logo-grad" x1="0" y1="0" x2="28" y2="28" gradientUnits="userSpaceOnUse">
+                    <stop offset="0%" stop-color="#8B5CF6" />
+                    <stop offset="100%" stop-color="#EC4899" />
+                  </linearGradient>
+                </defs>
+                <rect width="28" height="28" rx="8" fill="url(#mf-logo-grad)" />
+                <path d="M8 18V11.5L13 9V16.5M13 13.5L19 10.5V17.5" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                <circle cx="7.5" cy="18.5" r="2" fill="#FFFFFF" />
+                <circle cx="18.5" cy="18" r="2" fill="#FFFFFF" />
+              </svg>
+            </span>
+            <span class="brand-name">MusicFlow</span>
+          </button>
+          <button type="button" id="sidebar-close-btn" class="icon-btn mobile-only" aria-label="Close navigation">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M18 6L6 18M6 6l12 12" stroke-linecap="round" />
+            </svg>
+          </button>
+        </div>
+
+        <nav class="sidebar-scroll">
+          <!-- Section: Browse -->
+          <div class="nav-group">
+            <button type="button" class="nav-group-toggle" data-collapse="group-browse" aria-expanded="true">
+              <span>Browse</span>
+              <svg class="chevron" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M6 9l6 6 6-6" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </button>
+            <ul id="group-browse" class="nav-list">
+              <li>
+                <button type="button" class="nav-item is-active" data-nav="home">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M3 10.5L12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1v-9.5z" stroke-linejoin="round"/></svg>
+                  <span>Home</span>
+                </button>
+              </li>
+              <li>
+                <button type="button" class="nav-item" data-nav="explore">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><circle cx="12" cy="12" r="9"/><polygon points="15.5 8.5 13.5 13.5 8.5 15.5 10.5 10.5 15.5 8.5" stroke-linejoin="round"/></svg>
+                  <span>Explore</span>
+                </button>
+              </li>
+              <li>
+                <button type="button" class="nav-item" data-nav="discover">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83" stroke-linecap="round"/></svg>
+                  <span>Discover</span>
+                </button>
+              </li>
+              <li>
+                <button type="button" class="nav-item" data-nav="trending">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M3 17l6-6 4 4 8-8" stroke-linecap="round" stroke-linejoin="round"/><path d="M17 7h4v4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  <span>Trending</span>
+                </button>
+              </li>
+              <li>
+                <button type="button" class="nav-item" data-nav="new-releases">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M8 2v4M16 2v4M3 10h18" stroke-linecap="round"/></svg>
+                  <span>New Releases</span>
+                </button>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Section: Catalog -->
+          <div class="nav-group">
+            <button type="button" class="nav-group-toggle" data-collapse="group-catalog" aria-expanded="true">
+              <span>Catalog</span>
+              <svg class="chevron" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M6 9l6 6 6-6" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </button>
+            <ul id="group-catalog" class="nav-list">
+              <li>
+                <button type="button" class="nav-item" data-nav="artists">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-3.8 3.6-6 8-6s8 2.2 8 6" stroke-linecap="round"/></svg>
+                  <span>Popular Artists</span>
+                </button>
+              </li>
+              <li>
+                <button type="button" class="nav-item" data-nav="albums">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="2.5"/></svg>
+                  <span>Albums</span>
+                </button>
+              </li>
+              <li>
+                <button type="button" class="nav-item" data-nav="playlists">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M3 6h13M3 12h13M3 18h9" stroke-linecap="round"/><path d="M19 14v5a2 2 0 1 1-2-2h2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  <span>Playlists</span>
+                </button>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Section: Your Collection -->
+          <div class="nav-group">
+            <button type="button" class="nav-group-toggle" data-collapse="group-library" aria-expanded="true">
+              <span>Collection</span>
+              <svg class="chevron" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M6 9l6 6 6-6" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </button>
+            <ul id="group-library" class="nav-list">
+              <li>
+                <button type="button" class="nav-item" data-nav="favorites">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M12 20.5l-1.4-1.3C5.4 14.5 2 11.4 2 7.5 2 4.5 4.4 2 7.5 2c1.8 0 3.5.9 4.5 2.2C13 2.9 14.7 2 16.5 2 19.6 2 22 4.5 22 7.5c0 3.9-3.4 7-8.6 11.7L12 20.5z" stroke-linejoin="round"/></svg>
+                  <span>Favorite Songs</span>
+                  <span id="nav-fav-count" class="nav-count">0</span>
+                </button>
+              </li>
+              <li>
+                <button type="button" class="nav-item" data-nav="recent">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2" stroke-linecap="round"/></svg>
+                  <span>Recently Played</span>
+                </button>
+              </li>
+              <li>
+                <button type="button" class="nav-item" data-nav="library">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M4 19V5a1 1 0 0 1 1-1h3v16H5a1 1 0 0 1-1-1zM10 4h4v16h-4V4zM16 5l4 1v13l-4 1V5z" stroke-linejoin="round"/></svg>
+                  <span>My Library</span>
+                </button>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Section: User Playlists -->
+          <div class="nav-group">
+            <div class="nav-group-header">
+              <button type="button" class="nav-group-toggle" data-collapse="group-user-playlists" aria-expanded="true">
+                <span>Your Playlists</span>
+                <svg class="chevron" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M6 9l6 6 6-6" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </button>
+              <button type="button" id="sidebar-create-playlist-btn" class="icon-btn-sm" title="Create playlist" aria-label="Create playlist">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 5v14M5 12h14" stroke-linecap="round"/></svg>
+              </button>
+            </div>
+            <ul id="group-user-playlists" class="nav-list user-playlist-nav"></ul>
+          </div>
+        </nav>
+
+        <div class="sidebar-footer">
+          <label class="import-audio-btn" for="global-audio-upload">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M12 16V4m0 0l-4 4m4-4l4 4M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+            <span>Import Local Audio</span>
+          </label>
+          <input id="global-audio-upload" type="file" accept="audio/*" multiple hidden />
+          <p class="sidebar-tagline">Feel Every Beat. Discover Your Sound.</p>
+        </div>
+      </aside>
+
+      <!-- Main Workspace Column -->
+      <div class="workspace">
+        <!-- Sticky Top Bar -->
+        <header class="topbar">
+          <div class="topbar-left">
+            <button type="button" id="mobile-menu-btn" class="icon-btn mobile-only" aria-label="Open navigation">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M4 7h16M4 12h16M4 17h16" stroke-linecap="round" />
+              </svg>
+            </button>
+            <div class="history-nav">
+              <button type="button" id="nav-back-btn" class="icon-btn" aria-label="Go back" disabled>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 18l-6-6 6-6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </button>
+              <button type="button" id="nav-forward-btn" class="icon-btn" aria-label="Go forward" disabled>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18l6-6-6-6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </button>
+            </div>
+            <span id="topbar-breadcrumb" class="topbar-breadcrumb">Home</span>
+          </div>
+
+          <!-- Global Live Search -->
+          <div class="search-wrapper" id="search-wrapper">
+            <div class="search-input-box">
+              <svg class="search-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="11" cy="11" r="7" />
+                <path d="M21 21l-4.35-4.35" stroke-linecap="round" />
+              </svg>
+              <input
+                type="search"
+                id="global-search-input"
+                class="search-input"
+                placeholder="Search songs, artists, albums, playlists, genres..."
+                autocomplete="off"
+                aria-label="Global music search"
+              />
+              <kbd class="search-kbd" aria-hidden="true">/</kbd>
+              <button type="button" id="search-clear-btn" class="icon-btn-sm hidden" aria-label="Clear search">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6L6 18M6 6l12 12" stroke-linecap="round"/></svg>
+              </button>
+            </div>
+            <div id="search-dropdown" class="search-dropdown hidden" role="listbox" aria-label="Search suggestions"></div>
+          </div>
+
+          <!-- Topbar Right Primary Action -->
+          <div class="topbar-right">
+            <button type="button" id="topbar-stats-btn" class="btn-ghost" title="Listening Statistics">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 20V14M10 20V6M16 20V11M22 20V3" stroke-linecap="round"/></svg>
+              <span class="hide-sm">Stats</span>
+            </button>
+            <button type="button" id="topbar-new-playlist-btn" class="btn-primary" aria-label="Create new playlist">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 5v14M5 12h14" stroke-linecap="round"/></svg>
+              <span class="hide-sm">New Playlist</span>
+            </button>
+          </div>
+        </header>
+
+        <!-- Dynamic View Container -->
+        <main id="app-main" class="app-main" tabindex="-1"></main>
+      </div>
+
+      <!-- Playback Queue Slide-Over Drawer -->
+      <aside id="queue-drawer" class="queue-drawer" aria-label="Playback Queue" aria-hidden="true">
+        <div class="drawer-header">
+          <div>
+            <h2 class="drawer-title">Playback Queue</h2>
+            <p id="queue-subtitle" class="drawer-subtitle">0 tracks queued</p>
+          </div>
+          <div class="drawer-actions">
+            <button type="button" id="queue-clear-btn" class="btn-text">Clear</button>
+            <button type="button" id="queue-close-btn" class="icon-btn" aria-label="Close queue">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6L6 18M6 6l12 12" stroke-linecap="round"/></svg>
+            </button>
+          </div>
+        </div>
+        <div id="queue-list" class="queue-list"></div>
+      </aside>
+
+      <!-- Fixed Bottom Audio Player -->
+      <footer id="player-bar" class="player-bar" aria-label="Music Player">
+        <!-- Left: Track Info -->
+        <div class="player-track">
+          <button type="button" id="player-art-btn" class="player-art-wrap" aria-label="Open now playing view">
+            <img id="player-art" class="player-art" src="data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%23191D28'/%3E%3Ccircle cx='50' cy='50' r='28' fill='none' stroke='%238B5CF6' stroke-width='2'/%3E%3Ccircle cx='50' cy='50' r='8' fill='%23EC4899'/%3E%3C/svg%3E" alt="MusicFlow" referrerpolicy="no-referrer" />
+          </button>
+          <div class="player-meta">
+            <div class="player-title-row">
+              <span id="player-title" class="player-title">Select a track</span>
+              <span id="player-source-state" class="player-source-state hidden"></span>
+            </div>
+            <button type="button" id="player-artist-btn" class="player-artist">MusicFlow Library</button>
+          </div>
+          <button type="button" id="player-like-btn" class="icon-btn" aria-label="Like current track" disabled>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M12 20.5l-1.4-1.3C5.4 14.5 2 11.4 2 7.5 2 4.5 4.4 2 7.5 2c1.8 0 3.5.9 4.5 2.2C13 2.9 14.7 2 16.5 2 19.6 2 22 4.5 22 7.5c0 3.9-3.4 7-8.6 11.7L12 20.5z" stroke-linejoin="round"/></svg>
+          </button>
+          <button type="button" id="player-attach-btn" class="btn-attach hidden" title="Attach local audio file for playback">
+            Attach Audio
+          </button>
+        </div>
+
+        <!-- Center: Transport & Seek -->
+        <div class="player-center">
+          <div class="player-controls">
+            <button type="button" id="btn-shuffle" class="icon-btn" aria-label="Toggle shuffle" aria-pressed="false" title="Shuffle (S)">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 3h5v5M4 20L21 3M21 16v5h-5M15 15l6 6M4 4l5 5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+            <button type="button" id="btn-prev" class="icon-btn" aria-label="Previous track" title="Previous">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M6 6h2v12H6zm3.5 6l8.5 6V6z"/></svg>
+            </button>
+            <button type="button" id="btn-play-pause" class="play-btn-main" aria-label="Play" title="Play / Pause (Space)">
+              <svg id="icon-play" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+              <svg id="icon-pause" class="hidden" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M6 5h4v14H6zm8 0h4v14h-4z"/></svg>
+            </button>
+            <button type="button" id="btn-next" class="icon-btn" aria-label="Next track" title="Next">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M16 6h2v12h-2zm-10 0l8.5 6L6 18z"/></svg>
+            </button>
+            <button type="button" id="btn-repeat" class="icon-btn repeat-btn" aria-label="Repeat mode: off" title="Repeat (R)">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 2l4 4-4 4"/><path d="M3 11v-1a4 4 0 0 1 4-4h14"/><path d="M7 22l-4-4 4-4"/><path d="M21 13v1a4 4 0 0 1-4 4H3"/></svg>
+              <span id="repeat-one-badge" class="repeat-one-badge hidden">1</span>
+            </button>
+          </div>
+          <div class="player-progress-row">
+            <span id="player-current-time" class="time-label">0:00</span>
+            <input
+              type="range"
+              id="player-seek"
+              class="seek-slider"
+              min="0"
+              max="100"
+              value="0"
+              step="0.1"
+              aria-label="Seek playback position"
+            />
+            <span id="player-duration" class="time-label">0:00</span>
+          </div>
+        </div>
+
+        <!-- Right: Visualizer, Queue & Volume -->
+        <div class="player-right">
+          <canvas id="audio-visualizer" class="audio-visualizer" width="96" height="28" aria-label="Audio spectrum visualizer"></canvas>
+          <button type="button" id="btn-queue" class="icon-btn" aria-label="Toggle playback queue" aria-expanded="false" title="Queue">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6h16M4 12h10M4 18h10M18 14v7l4-3.5L18 14z" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+          <div class="volume-control">
+            <button type="button" id="btn-mute" class="icon-btn" aria-label="Mute" title="Mute (M)">
+              <svg id="icon-vol-on" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M11 5L6 9H2v6h4l5 4V5z"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07M19.07 4.93a10 10 0 0 1 0 14.14" stroke-linecap="round"/></svg>
+              <svg id="icon-vol-off" class="hidden" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M11 5L6 9H2v6h4l5 4V5z"/><path d="M23 9l-6 6M17 9l6 6" stroke-linecap="round"/></svg>
+            </button>
+            <input
+              type="range"
+              id="player-volume"
+              class="volume-slider"
+              min="0"
+              max="1"
+              step="0.01"
+              value="0.8"
+              aria-label="Volume"
+            />
+          </div>
+          <button type="button" id="btn-shortcuts" class="icon-btn hide-md" aria-label="Keyboard shortcuts" title="Keyboard shortcuts">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M6 10h.01M10 10h.01M14 10h.01M18 10h.01M8 14h8" stroke-linecap="round"/></svg>
+          </button>
+        </div>
+      </footer>
+
+      <!-- Mobile Bottom Navigation -->
+      <nav class="mobile-bottom-nav" aria-label="Mobile quick navigation">
+        <button type="button" class="mobile-nav-btn is-active" data-nav="home">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 10.5L12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1v-9.5z"/></svg>
+          <span>Home</span>
+        </button>
+        <button type="button" class="mobile-nav-btn" data-nav="explore">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><polygon points="15.5 8.5 13.5 13.5 8.5 15.5 10.5 10.5 15.5 8.5"/></svg>
+          <span>Explore</span>
+        </button>
+        <button type="button" class="mobile-nav-btn" data-nav="search">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.35-4.35" stroke-linecap="round"/></svg>
+          <span>Search</span>
+        </button>
+        <button type="button" class="mobile-nav-btn" data-nav="library">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19V5a1 1 0 0 1 1-1h3v16H5a1 1 0 0 1-1-1zM10 4h4v16h-4V4zM16 5l4 1v13l-4 1V5z"/></svg>
+          <span>Library</span>
+        </button>
+      </nav>
+    </div>
+
+    <!-- Modal Overlay Container -->
+    <div id="modal-root" class="modal-root hidden" role="dialog" aria-modal="true">
+      <div class="modal-backdrop" id="modal-backdrop"></div>
+      <div class="modal-dialog" id="modal-dialog"></div>
+    </div>
+
+    <!-- Hidden Input for Attaching Audio to a Specific Track -->
+    <input id="track-audio-attach-input" type="file" accept="audio/*" hidden />
+
+    <!-- Toast Container -->
+    <div id="toast-container" class="toast-container" aria-live="polite"></div>
+
+    <script type="module" src="/script.js"></script>
+  </body>
+</html>
